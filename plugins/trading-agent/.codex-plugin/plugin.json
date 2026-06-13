@@ -1,0 +1,36 @@
+{
+  "name": "trading-agent",
+  "version": "1.0.0",
+  "description": "Multi-role trading analysis workflow for Codex with phased subagent orchestration, deterministic helpers, and HTML report generation.",
+  "author": {
+    "name": "Expert Marketplace Migration"
+  },
+  "license": "MIT",
+  "keywords": [
+    "trading",
+    "stock-analysis",
+    "investment",
+    "risk-assessment",
+    "subagents",
+    "market-research"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Trading Analysis Team",
+    "shortDescription": "Debate-driven multi-agent trading analysis for Codex.",
+    "longDescription": "A self-contained Codex plugin for staged trading analysis with specialist role prompts, deterministic market-data helpers, and HTML report generation.",
+    "developerName": "Expert Marketplace Migration",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Shell",
+      "Subagents"
+    ],
+    "defaultPrompt": [
+      "Use $trading-analysis to analyze whether AAPL is a buy, sell, or hold.",
+      "Use $trading-analysis to run a quick analysis on TSLA.",
+      "Use $trading-analysis to produce a full HTML trading report for NVDA."
+    ]
+  }
+}

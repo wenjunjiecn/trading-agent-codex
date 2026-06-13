@@ -1,0 +1,7 @@
+interface:
+  display_name: "Trading Analysis"
+  short_description: "Debate-driven stock analysis for Codex"
+  default_prompt: "Use $trading-analysis to run a full buy/sell/hold analysis and generate an HTML report."
+
+policy:
+  allow_implicit_invocation: true
